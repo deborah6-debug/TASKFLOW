@@ -4,7 +4,6 @@ import { connection } from "next/server";
 import LogoutButton from "./LogoutButton";
 import ProjectsList from "./ProjectsList";
 
-export const dynamic = "force-dynamic";
 
 export default async function DashboardPage() {
   await connection();

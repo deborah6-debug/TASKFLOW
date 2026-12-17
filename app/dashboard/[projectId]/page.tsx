@@ -5,7 +5,6 @@ import Link from "next/link";
 import { ArrowLeft } from "lucide-react";
 import KanbanBoard from "./KanbanBoard";
 
-export const dynamic = "force-dynamic";
 export const instant = false;
 
 export default async function ProjectBoardPage({
